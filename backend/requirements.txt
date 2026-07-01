@@ -1,0 +1,27 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+email-validator
+sqlalchemy
+passlib
+pyjwt
+
+# AI (optional at runtime — app falls back to heuristic without keys)
+groq
+google-genai
+
+# Scheduling
+apscheduler
+
+# Security / connectors (optional)
+cryptography
+google-api-python-client
+google-auth
+google-auth-oauthlib
+
+# Postgres driver (only needed if you set a Postgres DATABASE_URL)
+psycopg[binary]
+python-multipart
+pypdf
+python-docx
